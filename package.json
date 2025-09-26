@@ -1,0 +1,22 @@
+{
+  "name": "cpan212_bookmanagement",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TrungNgoSecE/CPAN212_BookManagement.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TrungNgoSecE/CPAN212_BookManagement/issues"
+  },
+  "homepage": "https://github.com/TrungNgoSecE/CPAN212_BookManagement#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
